@@ -1,170 +1,272 @@
 <div align="center">
 
-# 🏡 Jaipur House Price Prediction
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:FF0080,35:9333EA,70:2563EB,100:06B6D4&height=300&section=header&text=Jaipur%20House%20Price%20Prediction&fontSize=42&fontColor=FFFFFF&animation=fadeIn&fontAlignY=36&desc=Machine%20Learning%20meets%20the%20Pink%20City&descAlignY=56&descSize=21" width="100%" alt="Jaipur House Price Prediction" />
 
-### An end-to-end Machine Learning project to estimate residential property prices in Jaipur.
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=26&duration=2500&pause=700&color=EC4899&center=true&vCenter=true&width=800&lines=%F0%9F%8F%A1%20Explore%20Properties%20in%20Jaipur;%F0%9F%93%9D%20Enter%20Property%20Details;%E2%9A%A1%20Get%20Instant%20Price%20Estimates;%F0%9F%A4%96%20Powered%20by%20Machine%20Learning" alt="🏡 Explore Properties in Jaipur | 📝 Enter Property Details | ⚡ Get Instant Price Estimates | 🤖 Powered by Machine Learning" />
 
-![Python](https://img.shields.io/badge/Python-3.x-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![Scikit-learn](https://img.shields.io/badge/Scikit--learn-Machine_Learning-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white)
-![Streamlit](https://img.shields.io/badge/Streamlit-Web_App-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white)
+<br/>
 
-**Explore the property • Enter its details • Get an instant estimated price**
+<img src="https://img.shields.io/badge/Python-3.x-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python" />
+<img src="https://img.shields.io/badge/Scikit--learn-ML-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white" alt="Scikit" />
+<img src="https://img.shields.io/badge/Streamlit-Web_App-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white" alt="Streamlit" />
+<img src="https://img.shields.io/badge/Status-Completed-22C55E?style=for-the-badge" alt="Status" />
+
+<br/><br/>
+
+<a href="#overview"><img src="https://img.shields.io/badge/✨_Overview-EC4899?style=for-the-badge" alt="✨ Overview" /></a>
+<a href="#preview"><img src="https://img.shields.io/badge/🖥️_Preview-8B5CF6?style=for-the-badge" alt="🖥️ Preview" /></a>
+<a href="#features"><img src="https://img.shields.io/badge/🚀_Features-3B82F6?style=for-the-badge" alt="🚀 Features" /></a>
+<a href="#workflow"><img src="https://img.shields.io/badge/🧠_Workflow-06B6D4?style=for-the-badge" alt="🧠 Workflow" /></a>
+<a href="#setup"><img src="https://img.shields.io/badge/⚙️_Setup-10B981?style=for-the-badge" alt="⚙️ Setup" /></a>
+<a href="#author"><img src="https://img.shields.io/badge/👤_Author-F59E0B?style=for-the-badge" alt="👤 Author" /></a>
 
 </div>
 
----
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:FF0080,20:FF8C00,40:FFD300,60:22C55E,80:06B6D4,100:8B5CF6&height=4" width="100%" alt="" />
 
-## ✨ Project Overview
+<a name="overview"></a>
 
-**Jaipur House Price Prediction** is an interactive Machine Learning application that estimates property prices using locality, property type, area, BHK, bathrooms, property age, and parking availability.
+<img src="https://capsule-render.vercel.app/api?type=soft&color=0:FF0080,50:C026D3,100:7C3AED&height=90&section=header&text=%E2%9C%A8%20Project%20Overview&fontSize=34&fontColor=FFFFFF&animation=twinkling" width="100%" alt="✨ Project Overview" />
 
-The project demonstrates the end-to-end ML workflow—from data preparation and model evaluation to saving a trained pipeline and deploying it through Streamlit.
+**Jaipur House Price Prediction** is an interactive Machine Learning application designed to estimate residential property prices across different localities in Jaipur.
 
-> 📌 **Dataset note:** This project uses a synthetic educational dataset created for learning and demonstration. Predictions are not actual market valuations.
+This project demonstrates the complete Machine Learning journey, from data cleaning and exploratory analysis to model training, evaluation, pipeline creation and deployment using Streamlit.
 
-## 🖥️ Application Preview
+<div align="center">
 
-### 🏠 Home Page
-![Home page](screenshots/home-page.webp)
+| 📍 Locality | 🏘️ Property Type | 📐 Area | 🛏️ BHK | 🛁 Bathrooms | 🕰️ Age | 🚗 Parking |
+|:---:|:---:|:---:|:---:|:---:|:---:|:---:|
 
-### 📊 Property Details & Prediction
-![Property details and prediction result](screenshots/prediction-form-and-result.webp)
-### 🏘️ Property Type Selection
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=2500&pause=700&color=06B6D4&center=true&vCenter=true&width=800&lines=7%20Property%20Inputs%20%E2%9E%9C%20ML%20Pipeline%20%E2%9E%9C%20Price%20Estimate" alt="7 Property Inputs ➜ ML Pipeline ➜ Price Estimate" />
 
-![Property Type Selection](screenshots/property_type.png)
-### 🧾 Prediction History
-![Prediction history and footer](screenshots/prediction-history-and-footer.webp)
+</div>
 
----
+> [!IMPORTANT]
+> This project uses a **synthetic educational dataset** created for learning and demonstration. Predictions are not actual Jaipur property market valuations.
 
-## 🚀 Features
 
-- 🏘️ Multiple property types: Apartment, Independent House, and Villa.
-- 📍 Six supported Jaipur localities.
-- 🧹 Data preprocessing: missing-value imputation, categorical encoding, and feature scaling.
-- 🤖 Model experimentation with Linear Regression and Random Forest Regressor.
-- 🔗 Reusable Scikit-learn preprocessing and prediction pipeline.
-- ⚡ Instant property price estimates.
-- 📋 Session-based prediction history.
-- 📥 Download prediction history as CSV.
-- 🎨 Dark blue and purple interface with property images, icons, and animations.
 
-## 🧰 Tech Stack
+<a name="preview"></a>
 
-| Area | Tools |
+<img src="https://capsule-render.vercel.app/api?type=soft&color=0:7C3AED,50:4F46E5,100:2563EB&height=90&section=header&text=%F0%9F%96%A5%EF%B8%8F%20Application%20Preview&fontSize=34&fontColor=FFFFFF&animation=twinkling" width="100%" alt="🖥️ Application Preview" />
+
+<div align="center">
+
+<sub>🔍 Click any screenshot to view it full size</sub>
+
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&duration=2500&pause=700&color=EC4899&center=true&vCenter=true&width=800&lines=%F0%9F%8F%A0%2001.%20Home%20Page" alt="🏠 01. Home Page" />
+
+<a href="screenshots/home-page.webp"><img src="screenshots/home-page.webp" width="100%" alt="🏠 01. Home Page" /></a>
+
+<br/>
+
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&duration=2500&pause=700&color=8B5CF6&center=true&vCenter=true&width=800&lines=%F0%9F%8F%98%EF%B8%8F%2002.%20Property%20Type%20Selection" alt="🏘️ 02. Property Type Selection" />
+
+<a href="screenshots/property_type.png"><img src="screenshots/property_type.png" width="100%" alt="🏘️ 02. Property Type Selection" /></a>
+
+<br/>
+
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&duration=2500&pause=700&color=06B6D4&center=true&vCenter=true&width=800&lines=%F0%9F%93%8A%2003.%20Details%20and%20Price%20Prediction" alt="📊 03. Details and Price Prediction" />
+
+<a href="screenshots/prediction-form-and-result.webp"><img src="screenshots/prediction-form-and-result.webp" width="100%" alt="📊 03. Details and Price Prediction" /></a>
+
+<br/>
+
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&duration=2500&pause=700&color=F59E0B&center=true&vCenter=true&width=800&lines=%F0%9F%A7%BE%2004.%20Prediction%20History" alt="🧾 04. Prediction History" />
+
+<a href="screenshots/prediction-history-and-footer.webp"><img src="screenshots/prediction-history-and-footer.webp" width="100%" alt="🧾 04. Prediction History" /></a>
+
+</div>
+
+<a name="features"></a>
+
+<img src="https://capsule-render.vercel.app/api?type=soft&color=0:2563EB,50:0891B2,100:06B6D4&height=90&section=header&text=%F0%9F%9A%80%20Features&fontSize=34&fontColor=FFFFFF&animation=twinkling" width="100%" alt="🚀 Features" />
+
+<table>
+<tr>
+<td width="50%" align="center"><h1>🏘️</h1><b>Multiple Property Types</b><br/>Apartment, Independent House and Villa.<br/><br/></td>
+<td width="50%" align="center"><h1>📍</h1><b>Jaipur Localities</b><br/>Six supported residential localities.<br/><br/></td>
+</tr>
+<tr>
+<td width="50%" align="center"><h1>🧹</h1><b>Data Preprocessing</b><br/>Missing value imputation, encoding and scaling.<br/><br/></td>
+<td width="50%" align="center"><h1>🤖</h1><b>Machine Learning</b><br/>Linear Regression and Random Forest Regressor.<br/><br/></td>
+</tr>
+<tr>
+<td width="50%" align="center"><h1>🔗</h1><b>ML Pipeline</b><br/>Reusable preprocessing and prediction workflow.<br/><br/></td>
+<td width="50%" align="center"><h1>⚡</h1><b>Instant Predictions</b><br/>Get estimated property prices interactively.<br/><br/></td>
+</tr>
+<tr>
+<td width="50%" align="center"><h1>📋</h1><b>Prediction History</b><br/>Keep track of recent predictions during a session.<br/><br/></td>
+<td width="50%" align="center"><h1>📥</h1><b>CSV Export</b><br/>Download prediction history.<br/><br/></td>
+</tr>
+</table>
+
+<a name="stack"></a>
+
+<img src="https://capsule-render.vercel.app/api?type=soft&color=0:0891B2,50:10B981,100:84CC16&height=90&section=header&text=%F0%9F%A7%B0%20Tech%20Stack&fontSize=34&fontColor=FFFFFF&animation=twinkling" width="100%" alt="🧰 Tech Stack" />
+
+<div align="center">
+
+<img src="https://skillicons.dev/icons?i=python,sklearn,git,github,vscode&theme=dark" height="70" alt="Python, Scikit-learn, Git, GitHub, VS Code" />
+
+<br/><br/>
+
+<img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white" alt="Pandas" /> <img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white" alt="NumPy" /> <img src="https://img.shields.io/badge/Matplotlib-11557C?style=for-the-badge" alt="Matplotlib" /> <img src="https://img.shields.io/badge/Seaborn-4C72B0?style=for-the-badge" alt="Seaborn" /> <img src="https://img.shields.io/badge/Joblib-DB2777?style=for-the-badge" alt="Joblib" />
+
+</div>
+
+| Category | Technologies |
 |---|---|
-| Programming | Python |
-| Data manipulation | Pandas, NumPy |
-| Visualization / EDA | Matplotlib, Seaborn |
-| Machine Learning | Scikit-learn |
-| Models explored | Linear Regression, Random Forest Regressor |
-| Web application | Streamlit |
-| Model persistence | Joblib |
+| 🐍 Programming | Python |
+| 🐼 Data Manipulation | Pandas, NumPy |
+| 📊 Data Visualization | Matplotlib, Seaborn |
+| 🧠 Machine Learning | Scikit-learn |
+| 🌲 Models Explored | Linear Regression, Random Forest Regressor |
+| 🌐 Web Application | Streamlit |
+| 💾 Model Persistence | Joblib |
 
-## 🔍 Machine Learning Workflow
+<a name="workflow"></a>
 
-1. Load and understand the dataset.
-2. Perform exploratory data analysis (EDA).
-3. Separate input features (`X`) and target (`y`).
-4. Split data into training and testing sets.
-5. Handle missing values.
-6. Inspect and handle relevant outliers.
-7. Encode categorical features.
-8. Scale numerical features where required.
-9. Train and compare regression models.
-10. Evaluate using R², MAE, and RMSE.
-11. Build and save the preprocessing-and-model pipeline.
-12. Load the saved pipeline in Streamlit for interactive predictions.
+<img src="https://capsule-render.vercel.app/api?type=soft&color=0:8B5CF6,50:D946EF,100:F43F5E&height=90&section=header&text=%F0%9F%A7%A0%20Machine%20Learning%20Workflow&fontSize=34&fontColor=FFFFFF&animation=twinkling" width="100%" alt="🧠 Machine Learning Workflow" />
 
-## 📂 Project Structure
+```mermaid
+flowchart TD
+    A(["📂 Load Dataset"])
+    B(["🔍 Exploratory Data Analysis"])
+    C(["✂️ Separate X and y"])
+    D(["🔀 Train-Test Split"])
+    E(["🩹 Missing Value Handling"])
+    F(["📉 Outlier Handling"])
+    G(["🔤 Categorical Encoding"])
+    H(["⚖️ Feature Scaling"])
+    I(["🤖 Train ML Models"])
+    J(["📊 Model Evaluation"])
+    K(["💾 Save ML Pipeline"])
+    L(["🚀 Streamlit Deployment"])
+    A ==> B
+    B ==> C
+    C ==> D
+    D ==> E
+    E ==> F
+    F ==> G
+    G ==> H
+    H ==> I
+    I ==> J
+    J ==> K
+    K ==> L
+    style A fill:#DB2777,stroke:#FFFFFF,stroke-width:2px,color:#FFFFFF
+    style B fill:#C026D3,stroke:#FFFFFF,stroke-width:2px,color:#FFFFFF
+    style C fill:#9333EA,stroke:#FFFFFF,stroke-width:2px,color:#FFFFFF
+    style D fill:#7C3AED,stroke:#FFFFFF,stroke-width:2px,color:#FFFFFF
+    style E fill:#4F46E5,stroke:#FFFFFF,stroke-width:2px,color:#FFFFFF
+    style F fill:#2563EB,stroke:#FFFFFF,stroke-width:2px,color:#FFFFFF
+    style G fill:#0284C7,stroke:#FFFFFF,stroke-width:2px,color:#FFFFFF
+    style H fill:#0891B2,stroke:#FFFFFF,stroke-width:2px,color:#FFFFFF
+    style I fill:#0D9488,stroke:#FFFFFF,stroke-width:2px,color:#FFFFFF
+    style J fill:#059669,stroke:#FFFFFF,stroke-width:2px,color:#FFFFFF
+    style K fill:#D97706,stroke:#FFFFFF,stroke-width:2px,color:#FFFFFF
+    style L fill:#DC2626,stroke:#FFFFFF,stroke-width:2px,color:#FFFFFF
+```
+
+### 📏 Model Evaluation Metrics
+
+| Metric | Purpose |
+|---|---|
+| 🎯 R² Score | Measures how well the model explains variation in house prices. |
+| 📐 MAE | Measures average absolute prediction error. |
+| 📊 RMSE | Gives greater weight to larger prediction errors. |
+
+<a name="structure"></a>
+
+<img src="https://capsule-render.vercel.app/api?type=soft&color=0:F43F5E,50:F97316,100:FACC15&height=90&section=header&text=%F0%9F%93%82%20Project%20Structure&fontSize=34&fontColor=FFFFFF&animation=twinkling" width="100%" alt="📂 Project Structure" />
 
 ```text
-Jaipur-House-Price-Prediction/
+🏡 Jaipur-House-Price-Prediction/
 │
-├── app.py
-├── jaipur_house_price_model.pkl
-├── Jaipur_House_Price_Prediction_500_Rows.csv
+├── 🐍 app.py
+├── 🧠 jaipur_house_price_model.pkl
+├── 📄 Jaipur_House_Price_Prediction_500_Rows.csv
 │
-├── asset/
+├── 🖼️ asset/
 │   ├── apartment.png
 │   ├── house.png
 │   └── villa.png
 │
-├── screenshots/
+├── 📸 screenshots/
 │   ├── home-page.webp
+│   ├── property_type.png
 │   ├── prediction-form-and-result.webp
 │   └── prediction-history-and-footer.webp
 │
-└── README.md
+└── 📘 README.md
 ```
 
-*Adjust filenames or folders in this example if your actual repository structure is different.*
+<a name="setup"></a>
 
-## ⚙️ Run Locally
+<img src="https://capsule-render.vercel.app/api?type=soft&color=0:059669,50:0D9488,100:0284C7&height=90&section=header&text=%E2%9A%99%EF%B8%8F%20Run%20Locally&fontSize=34&fontColor=FFFFFF&animation=twinkling" width="100%" alt="⚙️ Run Locally" />
 
-### 1. Clone the repository
+### 1️⃣ Clone the Repository
 
 ```bash
 git clone https://github.com/YOUR-USERNAME/YOUR-REPOSITORY.git
 cd YOUR-REPOSITORY
 ```
 
-### 2. Install dependencies
+### 2️⃣ Install Dependencies
 
 ```bash
 pip install streamlit pandas numpy scikit-learn joblib pillow
 ```
 
-For EDA notebooks or scripts, also install:
+For EDA notebooks:
 
 ```bash
 pip install matplotlib seaborn
 ```
 
-### 3. Run the application
+### 3️⃣ Run the Application
 
 ```bash
 python -m streamlit run app.py
 ```
 
-Make sure `jaipur_house_price_model.pkl` and the `asset/` folder are in the locations expected by your application.
+> [!TIP]
+> Make sure `jaipur_house_price_model.pkl` and the `asset/` folder are present in the locations expected by your application.
 
-## 📈 Model Evaluation
+<a name="learned"></a>
 
-The project uses regression evaluation metrics:
+<img src="https://capsule-render.vercel.app/api?type=soft&color=0:D946EF,50:8B5CF6,100:3B82F6&height=90&section=header&text=%F0%9F%8E%AF%20What%20I%20Learned&fontSize=34&fontColor=FFFFFF&animation=twinkling" width="100%" alt="🎯 What I Learned" />
 
-- **R² Score:** Measures how well the model explains variation in the target.
-- **MAE:** Measures average absolute prediction error.
-- **RMSE:** Penalizes larger prediction errors more heavily.
+- ✅ Data cleaning and exploratory data analysis.
+- ✅ Handling missing values and outliers.
+- ✅ Encoding categorical variables and scaling numerical features.
+- ✅ Building and comparing regression models.
+- ✅ Creating reusable Scikit-learn pipelines.
+- ✅ Evaluating models using R², MAE and RMSE.
+- ✅ Saving models using Joblib.
+- ✅ Deploying Machine Learning applications using Streamlit.
 
-Add your verified test-set scores here if you want to publish them. Do not report training scores as test performance.
+<a name="future"></a>
 
-## 🎯 What I Learned
+<img src="https://capsule-render.vercel.app/api?type=soft&color=0:06B6D4,50:6366F1,100:A855F7&height=90&section=header&text=%F0%9F%94%AE%20Future%20Improvements&fontSize=34&fontColor=FFFFFF&animation=twinkling" width="100%" alt="🔮 Future Improvements" />
 
-- Preparing tabular data for Machine Learning.
-- Building preprocessing workflows with Scikit-learn.
-- Comparing regression algorithms with appropriate metrics.
-- Saving and reusing an ML pipeline with Joblib.
-- Connecting a trained model to a Streamlit interface.
-- Building an interactive application for model predictions.
+- [ ] 🏙️ Use reliable real Jaipur property transaction data.
+- [ ] 📊 Improve model validation and performance.
+- [ ] 💡 Add prediction explanations and additional insights.
+- [ ] ☁️ Deploy the application to a cloud platform.
 
-## 🔮 Future Improvements
+<a name="author"></a>
 
-- Train and validate with reliable, real Jaipur property transaction data.
-- Add stronger validation and model monitoring.
-- Improve input validation and prediction explanations.
-- Deploy the application to a cloud hosting platform.
-
-## 👤 Author
-
-**Yash Talreja**
-
-If you find this project interesting, feel free to ⭐ the repository and share your feedback.
-
----
+<img src="https://capsule-render.vercel.app/api?type=soft&color=0:F59E0B,50:EF4444,100:EC4899&height=90&section=header&text=%F0%9F%91%A4%20Author&fontSize=34&fontColor=FFFFFF&animation=twinkling" width="100%" alt="👤 Author" />
 
 <div align="center">
 
-**Built with 🧠 Machine Learning and ❤️ Python**
+## Yash Talreja
+
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=2500&pause=700&color=3B82F6&center=true&vCenter=true&width=600&lines=Machine%20Learning%20Enthusiast%20%F0%9F%A4%96;Data%20Science%20Learner%20%F0%9F%93%8A;Always%20Learning%20and%20Building%20%F0%9F%9A%80" alt="Machine Learning Enthusiast 🤖 | Data Science Learner 📊 | Always Learning and Building 🚀" />
+
+**If you like this project, consider giving it a ⭐ on GitHub!**
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:06B6D4,30:2563EB,65:9333EA,100:FF0080&height=180&section=footer&text=Thank%20You%20for%20Visiting&fontSize=28&fontColor=FFFFFF&animation=twinkling&fontAlignY=70" width="100%" alt="Thank you for visiting" />
 
 </div>
